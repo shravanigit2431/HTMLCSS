@@ -1,0 +1,40 @@
+*{
+    margin:0%;
+    padding:0%;
+}
+html,body{
+    height: 100%;
+    width:100%;
+}
+#main{
+    height: 100%;
+    width:100%;
+  
+}
+#header{
+    height: 10%;
+    width: 100%;
+    background-color: aquamarine;
+    display:flex ;
+    
+}
+#text{
+    background:aliceblue;
+
+}
+#fake{
+    height: 10%;
+    width: 100%;
+    background-color: yellow;
+ 
+}
+#page1{
+   height: 90%;
+    width: 100%;
+    background-color: salmon;
+}
+#page2{
+   height: 90%;
+    width: 100%;
+    background-color: azure;
+}

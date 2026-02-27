@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    #main{
+         height:500px;
+         width:500px;
+         border:2px black solid; 
+         background-color: aqua;  
+         position: relative;   
+         margin:auto;  
+        }
+    #ma{ height:100px;
+         width:100px;
+         border:2px black solid;
+         background-color: blue; 
+         position: absolute;
+         top:00px;
+         left:00px;
+         animation-name:main;
+         animation-duration: 10s;
+    }@keyframes main{    
+        0%{
+            top:0px;
+            Left:0px;
+            background: red;
+        }
+        25%{
+            top:0px;
+            Left:400px;
+            background:yellow;
+        }
+       50%{top:400px;
+            left:400px;
+            background:rgb(128, 0, 255);
+
+       }
+        75%{
+            top:400px;
+            left:0px;
+            background:rgb(0, 255, 47);
+        }
+        100%{
+            top:0px;
+            left:0px;
+            background:rgb(85, 0, 255);
+        }
+    }
+</style>
+</head>
+<body>
+    <div id="main">
+    <div id="ma"></div>
+    </div>
+</body>
+</html>

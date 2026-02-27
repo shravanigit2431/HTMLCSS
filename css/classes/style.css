@@ -1,0 +1,13 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+html,body{
+    height: 80%;
+    width:50%;
+}
+.colour{
+    color:blue;
+    border:solid black 2px;
+    
+}

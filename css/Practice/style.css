@@ -1,0 +1,46 @@
+*{
+    margin:0;
+    padding: 0;
+}
+html,body{
+    height: 100%;
+width:100%;
+}
+header{
+background-color: brown;
+height: 30px;
+
+}
+img{
+    height: 200px;
+}
+#img_cont{
+    border:2px solid black;
+    height:450px;
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    height: 25px;
+    padding-top: 5px;
+   
+}
+a{
+    text-decoration: none;
+    margin-right: 10px;
+    
+    
+    
+}
+#bcont{
+    border:2px solid;
+}
+.b{
+    height: 75px;
+    width:75px;
+    border:2px solid red;
+
+}
