@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .progress_cont{
+            height: 20px;
+            width:90%;
+            border-radius: 20px;
+            background-color:beige;
+            border:2px solid;
+            position:relative;
+
+        }
+        #progress{
+
+            height:100%;
+            background-color: crimson;
+            border-radius: 20px;
+            width: 50%;
+            animation-name: change;
+            animation-duration: 2s;
+            animation-timing-function: ease-out;
+            animation-delay: 2;
+        }
+        @keyframes change{
+            0%{width:0%;}
+            90%{width:95%;}
+            0%{width:0%}
+            100%{width:100%}
+        }
+    </style>
+</head>
+<body>
+    <div class="progress_cont">
+        <div id="progress"></div>
+    </div>
+</body>
+</html>

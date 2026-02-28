@@ -14,19 +14,56 @@ html,body{
 #header{
     height: 10%;
     width: 100%;
-    background-color: aquamarine;
+    background-color: whitesmoke;
+    position: fixed;
+
     display:flex ;
+    align-items: center;
+    justify-content: space-around;
     
 }
-#text{
-    background:aliceblue;
+#logo{
+    height:70%;
 
+}
+#logo img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#text{
+    color: blue;
+    
+
+}
+#contactdetails{
+   
+    font-weight: lighter;
+}
+.icon{
+  
+   padding: 10px;
+   border-radius: 50%;
+}
+.icon:hover{
+ background-color: lightblue;
+}
+#login{
+    padding: 10px;
+   border-radius: 50px;
+    display: flex;
+    
+}
+#login:hover{
+ background-color: lightblue;   
+}
+#try{
+    
 }
 #fake{
     height: 10%;
     width: 100%;
     background-color: yellow;
- 
 }
 #page1{
    height: 90%;

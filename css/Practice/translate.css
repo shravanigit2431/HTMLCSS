@@ -1,0 +1,42 @@
+*{
+    margin:0;
+    padding: 0;
+}
+html,body{
+    height:100%;
+    width: 100%;
+}
+.box{
+    height:50px;
+    width:50px;
+    padding:5px;
+    margin:20px;
+    border-radius: 5px;
+    transition-property: all;
+    transition-duration: 1s;
+    transition-timing-function: ease-in-out;
+}
+#box1{
+    background-color: greenyellow;
+}
+#box1:hover{
+    transform: translate(50px);
+}
+#box2{
+    background-color: blueviolet;
+}
+#box2:hover{
+  transform: translate(50px,50px);
+}
+#box3{
+    background-color: violet;
+}
+#box3:hover{
+  transform: translateX(50px);  
+}
+#box4{
+    background-color:indianred;
+}
+#box4:hover{
+  transform: translateY(50px);  
+}
